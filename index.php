@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Rental Point | Find your perfect rental home</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="View/style.css">
 </head>
 <body>
   <header>
@@ -19,8 +19,8 @@
       <nav class="nav-links">
         <a href="#">About</a>
         <div class="nav-auth">
-          <a href="user_views/createAccount.php" class="register">Register</a>
-          <a href="login.php" class="btn btn-primary">Login</a>
+          <a href="View/user_views/createAccount.php" class="register">Register</a>
+          <a href="View/login.php" class="btn btn-primary">Login</a>
         </div>
       </nav>
     </div>
@@ -31,8 +31,8 @@
     <p>Discover verified apartments, sublets, and roommates. Skip the chaotic Facebook groups and connect directly with trusted owners today.</p>
     
     <div class="hero-actions">
-      <a href="login.php" class="btn btn-primary">Login to Account</a>
-      <a href="user_views/createAccount.php" class="btn btn-outline">Register</a>
+      <a href="View/login.php" class="btn btn-primary">Login to Account</a>
+      <a href="View/user_views/createAccount.php" class="btn btn-outline">Register</a>
     </div>
   </section>
 
@@ -72,7 +72,7 @@
     </div>
   </section>
 
-  <?php include "footer.php"; ?>
+  <?php include "View/user_views/footer.php"; ?>
   
 </body>
 </html>
